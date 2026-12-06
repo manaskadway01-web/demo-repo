@@ -1,4 +1,4 @@
 # demo-repo
 This is my first repository.
 <br>
-Author - Manas Kadway
+Author - Manas (Skill)
